@@ -1,0 +1,5 @@
+## Example Output
+
+- Image size: 640×640
+- Detected chickens: 12
+- Inference time: ~16 ms
